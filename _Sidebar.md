@@ -1,6 +1,6 @@
 ### Note pages
 * [Home](https://github.com/StMaHa/raspberry-setup/wiki/Home)
-* [System](https://github.com/StMaHa/raspberry-examples/wiki/System)
+* [System](https://github.com/StMaHa/raspberry-setup/wiki/System)
   * [Enable UART for headless use](https://github.com/StMaHa/raspberry-setup/wiki/System#enable-uart-for-headless-use-of-raspberry-pi)
   * [Isolation of CPU cores](https://github.com/StMaHa/raspberry-setup/wiki/System#isolation-of-cpu-cores)
 * [Desktop](https://github.com/StMaHa/raspberry-setup/wiki/Desktop)
