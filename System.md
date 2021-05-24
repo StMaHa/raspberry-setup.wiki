@@ -17,13 +17,13 @@ To verify call:
 * cat /sys/devices/system/cpu/isolated  _# will show isolated cpus_
 * htop  _# will show two lazy cpus_
 
-## Kernel building on Raspberry Pi 4 ##
+## Kernel building on Raspberry Pi 4
 ```console
 sudo apt install git bc bison flex libssl-dev make
 
 git clone --depth=1 --branch <branch> https://github.com/raspberrypi/linux
 ```
-### 32 bit OS ###
+### 32 bit OS
 ```console
 cd linux
 KERNEL=kernel7l
@@ -36,7 +36,7 @@ sudo cp arch/arm/boot/dts/overlays/README /boot/overlays/
 sudo cp arch/arm/boot/zImage /boot/$KERNEL.img
 ```
 
-### 64 bit OS ###
+### 64 bit OS
 ```console
 cd linux
 KERNEL=kernel8
