@@ -93,7 +93,6 @@ make -j4 ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- Image modules dtbs
 ```
 Deploy kernel onto SD card
 ```console
-sudo cp mnt/fat32/$KERNEL.img mnt/fat32/$KERNEL-backup.img
 sudo cp arch/arm64/boot/Image mnt/fat32/$KERNEL.img
 sudo cp arch/arm64/boot/dts/broadcom/*.dtb mnt/fat32/
 sudo cp arch/arm64/boot/dts/overlays/*.dtb* mnt/fat32/overlays/
