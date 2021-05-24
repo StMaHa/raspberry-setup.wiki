@@ -4,7 +4,7 @@
   * [Enable UART for headless use](https://github.com/StMaHa/raspberry-setup/wiki/System#enable-uart-for-headless-use-of-raspberry-pi)
   * [Isolation of CPU cores](https://github.com/StMaHa/raspberry-setup/wiki/System#isolation-of-cpu-cores)
   * [Add system to AD](https://github.com/StMaHa/raspberry-setup/wiki/Domain)
-  * [Building kernel on Raspberry Pi 4](https://github.com/StMaHa/raspberry-setup/wiki/System#building-kernel-on-paspberry-pi-4)
+  * [Kernel building on Raspberry Pi 4](https://github.com/StMaHa/raspberry-setup/wiki/System#kernel-building-on-paspberry-pi-4)
 * [Desktop](https://github.com/StMaHa/raspberry-setup/wiki/Desktop)
   * [Setup XFCE4 on Raspberry Pi](https://github.com/StMaHa/raspberry-setup/wiki/Desktop#setup-xfce4-on-raspberry-pi)
 * [Image](https://github.com/StMaHa/raspberry-setup/wiki/Image)
