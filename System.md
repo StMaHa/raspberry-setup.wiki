@@ -116,7 +116,7 @@ sudo umount mnt/ext4
 ```
 **Info: Add 'VERBOSE=1' for detailed out put in case of failures.**  
 
-### Device tree overlays
+## Device tree overlays
 Build device tree overlay:
 ```
 $ dtc -O dtb -o my-device.dtbo my-device-overlay.dts
