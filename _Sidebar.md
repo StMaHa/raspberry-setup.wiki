@@ -6,7 +6,7 @@
   * [Isolation of CPU cores](https://github.com/StMaHa/raspberry-setup/wiki/System#isolation-of-cpu-cores)
   * [Add system to AD](https://github.com/StMaHa/raspberry-setup/wiki/Domain)
   * [Kernel building on Raspberry Pi 4](https://github.com/StMaHa/raspberry-setup/wiki/System#kernel-building-on-raspberry-pi-4)
-  * [Device tree overlays](https://github.com/StMaHa/raspberry-setup/wiki/System#Device tree overlays)
+  * [Device tree overlays](https://github.com/StMaHa/raspberry-setup/wiki/System#Device-tree-overlays)
 * [Desktop](https://github.com/StMaHa/raspberry-setup/wiki/Desktop)
   * [Setup XFCE4 on Raspberry Pi](https://github.com/StMaHa/raspberry-setup/wiki/Desktop#setup-xfce4-on-raspberry-pi)
 * [Image](https://github.com/StMaHa/raspberry-setup/wiki/Image)
