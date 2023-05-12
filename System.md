@@ -6,6 +6,20 @@ add _enable_uart=1_ at the end of file _config.txt_ on the **boot** partition.
 sudo nano config.txt
 ```
 
+## I2C
+To set a different I2C baudrate on Raspberry Pi
+add the following line to /boot/config.txt:
+```
+dtparam=i2c_arm_baudrate=400000
+```
+To get the actual I2C baudrate on Raspberry Pi run...
+```
+$ sudo echo "ibase=16; $(xxd -ps -u /sys/class/i2c-adapter/i2c-1/of_node/clock-frequency)" | bc
+```
+```
+$ 400000
+```
+
 ## Isolation of CPU cores
 > Core 1 = 0  
 > Core 2 = 1  
@@ -101,3 +115,14 @@ sudo umount mnt/fat32
 sudo umount mnt/ext4
 ```
 **Info: Add 'VERBOSE=1' for detailed out put in case of failures.**  
+
+### Device tree overlays
+Build device tree overlay:
+```
+$ dtc -O dtb -o my-device.dtbo my-device-overlay.dts
+```
+On Raspberry Pi copy the device tree overlay to /boot/overlays/
+```
+$ sudo cp my-device.dtbo /boot/overlays/
+```
+
